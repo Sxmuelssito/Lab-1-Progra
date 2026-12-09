@@ -102,3 +102,4 @@ class EstadisticaVelocidades(EtapaPipeline[list[Experimento], list[Experimento]]
         resultados[f"suave_k{k}_desv_original"] = filas["v_m_s"].std()
         resultados[f"suave_k{k}_desv_suavizada"] = filas[f"v_suave_k{k}"].std()
         resultados[f"suave_k{k}_filas_sin_valor"] = n - len(filas)
+

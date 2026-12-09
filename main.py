@@ -11,6 +11,7 @@ from stages import (
     AnalisisIndividual,
     CargaExperimentos,
     AnalisisEspacial,
+    Espaciamiento,
     ComparacionExperimentos,
     ComparacionRendimiento,
     ConstruccionTabla,
@@ -62,6 +63,7 @@ def main(argumentos: Sequence[str] | None = None) -> int:
         AnalisisIndividual(),
         EstadisticaVelocidades(),
         AnalisisEspacial(),
+        Espaciamiento(),
         ComparacionExperimentos(),
         ExportacionResultados(),
     ]
