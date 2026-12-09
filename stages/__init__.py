@@ -8,6 +8,7 @@ from .preparacion import PreparacionTrayectorias
 from .espacial import AnalisisEspacial
 from .tabla import ConstruccionTabla
 from .rendimiento import ComparacionRendimiento
+from .estadistica import EstadisticaVelocidades
 
 __all__ = [
     "AnalisisEspacial",
@@ -16,6 +17,7 @@ __all__ = [
     "ComparacionExperimentos",
     "ComparacionRendimiento",
     "ConstruccionTabla",
+    "EstadisticaVelocidades",
     "ExportacionResultados",
     "PreparacionTrayectorias",
 ]
