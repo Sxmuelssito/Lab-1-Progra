@@ -12,6 +12,7 @@ from stages import (
     CargaExperimentos,
     AnalisisEspacial,
     ComparacionExperimentos,
+    ConstruccionTabla,
     ExportacionResultados,
     PreparacionTrayectorias,
 )
@@ -54,6 +55,7 @@ def main(argumentos: Sequence[str] | None = None) -> int:
     etapas = [
         CargaExperimentos(),
         PreparacionTrayectorias(),
+        ConstruccionTabla(),
         AnalisisIndividual(),
         AnalisisEspacial(),
         ComparacionExperimentos(),

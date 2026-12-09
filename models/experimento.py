@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass, field
 
+import pandas as pd 
+
 from .observacion import Observacion
 from .trayectoria import Trayectoria
 
@@ -15,3 +17,5 @@ class Experimento:
     trayectorias: list[Trayectoria] = field(default_factory=list)
     resultados_individuales: dict[int, dict[str, float]] = field(default_factory=dict)
     resultados_colectivos: dict[str, float] = field(default_factory=dict)
+    tabla: pd.DataFrame | None = None 
+    validacion: dict[str, float] = field(default_factory = dict)
