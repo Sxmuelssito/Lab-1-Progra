@@ -80,5 +80,4 @@ class ConstruccionTabla(EtapaPipeline[list[Experimento], list[Experimento]]):
             "y_min_m": tabla["y"].min(), "y_max_m": tabla["y"].max(),
         }
         print(f"{experimento.nombre}: tabla con {tabla.shape[0]} filas, "
-            f"{len(experimento.trayectorias)} peatones, {saltos} saltos de frame")
-        
+            f"{len(experimento.trayectorias)} peatones, {saltos} saltos de frame")        

@@ -17,7 +17,10 @@ from stages import (
     ConstruccionTabla,
     EstadisticaVelocidades,
     ExportacionResultados,
+    FlujoDensidad,
+    ModeladoVelocidad,
     PreparacionTrayectorias,
+    Visualizacion,
 )
 
 
@@ -65,6 +68,9 @@ def main(argumentos: Sequence[str] | None = None) -> int:
         AnalisisEspacial(),
         Espaciamiento(),
         ComparacionExperimentos(),
+        ModeladoVelocidad(),
+        FlujoDensidad(),
+        Visualizacion(),
         ExportacionResultados(),
     ]
     pipeline = Pipeline(etapas)

@@ -10,6 +10,10 @@ from .tabla import ConstruccionTabla
 from .rendimiento import ComparacionRendimiento
 from .estadistica import EstadisticaVelocidades
 from .espaciamiento import Espaciamiento
+from .modelado import ModeladoVelocidad
+from .flujo_densidad import FlujoDensidad
+from .visualizacion import Visualizacion
+
 
 __all__ = [
     "AnalisisEspacial",
@@ -21,7 +25,10 @@ __all__ = [
     "Espaciamiento",
     "EstadisticaVelocidades",
     "ExportacionResultados",
+    "FlujoDensidad",
+    "ModeladoVelocidad",
     "PreparacionTrayectorias",
+    "Visualizacion",
 ]
 
 
